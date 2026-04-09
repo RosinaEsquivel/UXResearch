@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///Users/rosina/Downloads/ux_research_playbook_1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UX Research &amp; Interview Guide</title>
+<link href="./UX Research &amp; Interview Guide_files/css2" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════ HERO ═══════ -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Interactive Guide</div>
+    <h1><em>UX</em> Research &amp; Interview Playbook</h1>
+    <p class="hero-sub">A complete guide to UX research methodologies, interview planning, sample questions, presentation structure, and how to deliver key findings effectively.</p>
+    <div class="hero-nav">
+      <a href="file:///Users/rosina/Downloads/ux_research_playbook_1.html#methodologies" class="btn-primary">Methodologies ↓</a>
+      <a href="file:///Users/rosina/Downloads/ux_research_playbook_1.html#questions" class="btn-secondary">Sample Questions</a>
+      <a href="file:///Users/rosina/Downloads/ux_research_playbook_1.html#decks" class="btn-tertiary">Presentation Structure</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ METHODOLOGIES ═══════ -->
+<section id="methodologies">
+  <div class="section-label">Foundations</div>
+  <h2>UX <em>Research Methodologies</em></h2>
+  <p class="section-desc">All UX research relies on two complementary approaches. Understanding when to use each one is the foundation of any well-designed study.</p>
+
+  <div class="method-grid">
+    <div class="method-card quant" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="method-icon">📊</div>
+      <h3>Quantitative</h3>
+      <div class="subtitle">Answers: how many? how often?</div>
+      <p>Measurable, numerical data. Used to validate hypotheses, measure the impact of a change, and compare options at scale. Its strength is objectivity; its limitation is that numbers alone don't explain the why.</p>
+      <div class="method-tags">
+        <span class="tag">Surveys</span>
+        <span class="tag">A/B Testing</span>
+        <span class="tag">Analytics</span>
+        <span class="tag">Task Metrics</span>
+        <span class="tag">Rankings</span>
+      </div>
+    </div>
+
+    <div class="method-card qual" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="method-icon">🎙️</div>
+      <h3>Qualitative</h3>
+      <div class="subtitle">Answers: why? how?</div>
+      <p>Open-ended exploration of motivations, mental models, and context. Ideal for uncovering problems that haven't been defined yet and for understanding unexpected behaviors. Its strength is depth and nuance.</p>
+      <div class="method-tags">
+        <span class="tag">Interviews</span>
+        <span class="tag">Contextual Inquiry</span>
+        <span class="tag">Usability Testing</span>
+        <span class="tag">Card Sorting</span>
+        <span class="tag">Diary Studies</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="compare-wrapper">
+    <div class="compare-header">
+      <div>Dimension</div>
+      <div>Quantitative</div>
+      <div>Qualitative</div>
+    </div>
+    <div class="compare-row"><div>Sample size</div><div><span class="check">Large (50+)</span></div><div><span class="check">Small (5–15)</span></div></div>
+    <div class="compare-row"><div>Data type</div><div>Numerical / statistical</div><div>Narrative / contextual</div></div>
+    <div class="compare-row"><div>Best timing</div><div>Hypothesis validation</div><div>Discovery &amp; exploration</div></div>
+    <div class="compare-row"><div>Typical output</div><div>Trends &amp; benchmarks</div><div>Insights &amp; "whys"</div></div>
+    <div class="compare-row"><div>Main risk</div><div>Lacks context</div><div>Researcher bias</div></div>
+    <div class="compare-row"><div>Strongest when</div><div>Combined with qualitative</div><div>Combined with quantitative</div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ INTERVIEW PLAN ═══════ -->
+<section id="plan">
+  <div class="section-label">Step by step</div>
+  <h2>UX <em>Interview Plan</em></h2>
+  <p class="section-desc">An 8-step framework for planning and executing effective UX interviews. Click each step to expand details.</p>
+
+  <div class="timeline">
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">1</div>
+      <div class="timeline-card">
+        <div class="phase-label">Planning</div>
+        <h3>Define the research objective</h3>
+        <p>Before recruiting a single participant, articulate what you need to learn and what decisions the research will unlock.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li>Write 2–4 clear research questions</li>
+            <li>For each question, note the decision it will unlock (e.g., "Should we build feature X or Y first?")</li>
+            <li>Frame objectives around validating the problem, testing feature usefulness, and identifying friction early</li>
+            <li>Avoid vague goals like "learn about users" — be specific about what changes based on the answer</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">2</div>
+      <div class="timeline-card">
+        <div class="phase-label">Planning</div>
+        <h3>Choose the right method and format</h3>
+        <p>Match the method to the maturity of what you're testing. Early concepts → open interviews. Refined prototypes → moderated usability sessions.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li>Define session length (45–60 min tends to work well for discovery)</li>
+            <li>Decide on structured vs. semi-structured moderation</li>
+            <li>Choose remote or in-person based on participant availability and context needs</li>
+            <li>Use a semi-structured guide covering: current workflows, cognitive load, feature reactions, prioritization</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">3</div>
+      <div class="timeline-card">
+        <div class="phase-label">Recruitment</div>
+        <h3>Recruit representative participants</h3>
+        <p>Recruit across the roles that will actually use, administer, or be affected by the product.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li>Map out key user roles and organizational contexts</li>
+            <li>Recruit 5–8 participants per distinct role or segment</li>
+            <li>Include at least 2–3 different organizations to surface environmental differences</li>
+            <li>Don't forget adjacent roles — supervisors, IT admins, and analysts often reveal blockers operators won't mention</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">4</div>
+      <div class="timeline-card">
+        <div class="phase-label">Design</div>
+        <h3>Structure the session in phases</h3>
+        <p>Move from broad context to specific reactions — understand the participant's world before showing them yours.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li><strong>Phase 1 (15–20 min):</strong> Context &amp; current workflow — have them walk through a recent difficult scenario</li>
+            <li><strong>Phase 2 (20–25 min):</strong> Feature preview — show concepts one at a time with neutral prompts</li>
+            <li><strong>Phase 3 (10–15 min):</strong> Prioritization &amp; wrap-up — feature ranking and the "adoption question"</li>
+            <li>Never open with features — anchoring to your solution before understanding their reality biases all responses</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">5</div>
+      <div class="timeline-card">
+        <div class="phase-label">Design</div>
+        <h3>Prepare a discussion guide, not a script</h3>
+        <p>Write 8–12 core questions organized by phase, with follow-up probes ready but room for unexpected tangents.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li>Focus on behaviors and context, not isolated opinions</li>
+            <li>"Tell me about the last time you…" &gt; "Would you like a feature that…?"</li>
+            <li>Include probes for each main question to dig deeper</li>
+            <li>The best insights often come from unexpected tangents — leave room for them</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">6</div>
+      <div class="timeline-card">
+        <div class="phase-label">Execution</div>
+        <h3>Plan your analysis before you start</h3>
+        <p>Decide how you'll synthesize findings before running sessions — not after, when you have hours of recordings and no framework.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li>Assign a dedicated notetaker (separate from the moderator)</li>
+            <li>Use a consistent tagging structure: pain points, feature reactions, workflow context, adoption risks</li>
+            <li>After all sessions, cluster findings by theme — not by participant</li>
+            <li>Organize into: problems identified, feature evaluations, and adoption risks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">7</div>
+      <div class="timeline-card">
+        <div class="phase-label">Synthesis</div>
+        <h3>Report with clear priorities</h3>
+        <p>Structure the report around decisions, not just observations. For each finding, state the implication and recommended action.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li><strong>Tier 1:</strong> Act now — design fixes that can move forward without additional decisions</li>
+            <li><strong>Tier 2:</strong> Needs more research — strategic questions requiring engineering or legal input</li>
+            <li><strong>Tier 3:</strong> Monitor over time — concerns that may or may not become blockers</li>
+            <li>Separate immediate design improvements from open strategic questions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item" onclick="toggleTimeline(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="timeline-dot">8</div>
+      <div class="timeline-card">
+        <div class="phase-label">Iteration</div>
+        <h3>Plan for iteration</h3>
+        <p>A single round of interviews is rarely enough. Plan for at least two: one exploratory and one to test the revised design.</p>
+        <div class="timeline-details">
+          <ul class="detail-list">
+            <li>Round 1: explore the problem space and validate early concepts</li>
+            <li>Round 2: test revised design that incorporates Round 1 findings</li>
+            <li>This iterative approach reduces the risk of expensive post-launch corrections</li>
+            <li>Define success metrics before Round 2 so you know when to stop iterating</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ SAMPLE QUESTIONS ═══════ -->
+<section id="questions">
+  <div class="section-label teal">Question Bank</div>
+  <h2>Sample <em class="teal">Interview Questions</em></h2>
+  <p class="section-desc">Questions organized by interview phase. Each question includes its purpose and whether it's a core question, a follow-up probe, or a closing prompt. Click each phase to expand.</p>
+
+  <div class="q-phase-grid">
+    <!-- PHASE 1 -->
+    <div class="q-phase" onclick="togglePhase(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="q-phase-header">
+        <div class="q-phase-num">P1</div>
+        <div>
+          <h3>Understanding Their Day-to-Day</h3>
+          <div style="font-size:0.82rem; color:var(--text-dim);">Their role, tools, and what makes the work hard</div>
+        </div>
+        <span class="q-time">15–20 min</span>
+      </div>
+      <div class="q-phase-body">
+        <div class="q-list">
+          <div class="q-item">
+            <div>
+              <div class="q-text">Walk me through what a typical shift looks like for you — what tools are open, what's on your screen.</div>
+              <div class="q-why">Surfaces the real environment before showing anything new. Reveals tool sprawl and cognitive load organically.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">Can you tell me about a recent situation where things got especially difficult or stressful? What happened?</div>
+              <div class="q-why">Uncovers pain points through a concrete story rather than abstract opinions.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">When that happened, how did you handle it? What workarounds did you use?</div>
+              <div class="q-why">Reveals improvised solutions — these are design opportunities hiding in plain sight.</div>
+            </div>
+            <span class="q-badge probe">Probe</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">How often does [the difficult scenario] come up? Daily, weekly, once a month?</div>
+              <div class="q-why">Adds quantitative frequency to a qualitative story — helps prioritize which problems matter most.</div>
+            </div>
+            <span class="q-badge probe">Probe</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">If you could change one thing about your current setup, what would it be?</div>
+              <div class="q-why">Forces prioritization and reveals what they care about most — not what they think you want to hear.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHASE 2 -->
+    <div class="q-phase" onclick="togglePhase(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="q-phase-header">
+        <div class="q-phase-num">P2</div>
+        <div>
+          <h3>Feature Preview &amp; Evaluation</h3>
+          <div style="font-size:0.82rem; color:var(--text-dim);">Rate each concept in the context of their real workflow</div>
+        </div>
+        <span class="q-time">20–25 min</span>
+      </div>
+      <div class="q-phase-body">
+        <div class="q-list">
+          <div class="q-item">
+            <div>
+              <div class="q-text">I'm going to show you a concept. Take a moment to look at it — what's the first thing you notice?</div>
+              <div class="q-why">Captures unfiltered first impressions before any explanation anchors their perception.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">Walk me through how you'd use this during [the scenario you described earlier].</div>
+              <div class="q-why">Grounds feature reactions in real context, not abstract usefulness.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">What concerns come to mind as you look at this?</div>
+              <div class="q-why">Surfaces objections early — these become your adoption risk inventory.</div>
+            </div>
+            <span class="q-badge probe">Probe</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">How does this compare to how you handle this today?</div>
+              <div class="q-why">Reveals whether the feature is genuinely better than the current workaround — sometimes it isn't.</div>
+            </div>
+            <span class="q-badge probe">Probe</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">Is there anything missing here that you'd need to make this actually useful?</div>
+              <div class="q-why">Captures unmet requirements that emerged organically — these become your "features that emerged" list.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">Would this add value during the task, or only after? Or both?</div>
+              <div class="q-why">Clarifies timing — some features users think they want during the task would actually distract. Critical for scoping.</div>
+            </div>
+            <span class="q-badge probe">Probe</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHASE 3 -->
+    <div class="q-phase" onclick="togglePhase(this)" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="q-phase-header">
+        <div class="q-phase-num">P3</div>
+        <div>
+          <h3>Prioritization &amp; Wrap-Up</h3>
+          <div style="font-size:0.82rem; color:var(--text-dim);">Ranking, adoption signals, and final thoughts</div>
+        </div>
+        <span class="q-time">10–15 min</span>
+      </div>
+      <div class="q-phase-body">
+        <div class="q-list">
+          <div class="q-item">
+            <div>
+              <div class="q-text">Now that you've seen all of these, rank them from most to least useful for your work.</div>
+              <div class="q-why">Creates a lightweight quantitative signal that can be aggregated across participants.</div>
+            </div>
+            <span class="q-badge core">Core</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">What's the one thing that would need to be true for you to actually use this tool every day?</div>
+              <div class="q-why">The adoption question — often surfaces the single biggest blocker that no other question catches.</div>
+            </div>
+            <span class="q-badge closing">Closing</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">Is there anything we didn't cover that you think we should know?</div>
+              <div class="q-why">A classic closing question that often unlocks something the participant was hesitant to raise unprompted.</div>
+            </div>
+            <span class="q-badge closing">Closing</span>
+          </div>
+          <div class="q-item">
+            <div>
+              <div class="q-text">If this tool didn't integrate with [their primary system], would you still use it?</div>
+              <div class="q-why">Directly tests the integration dependency — the answer reveals whether you're building a nice-to-have or a must-have.</div>
+            </div>
+            <span class="q-badge probe">Probe</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight-box teal-box" style="margin-top: 2rem;">
+    <strong>Tip:</strong> Never ask "Would you use this?" — people are bad at predicting their own future behavior. Instead, ask "Walk me through how you'd use this during [specific scenario]." If they can't describe a concrete use, that's your answer.
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ PRESENTATION STRUCTURE ═══════ -->
+<section id="decks">
+  <div class="section-label purple">Deliverables</div>
+  <h2>Presentation <em class="purple">Structure</em></h2>
+  <p class="section-desc">You need two decks: one to run the interview sessions, and one to present your key findings. Here's the recommended structure for each, with slide-by-slide guidance.</p>
+
+  <div class="deck-grid">
+    <!-- INTERVIEW DECK -->
+    <div class="deck-card interview" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <h3>Interview Session Deck</h3>
+      <div class="deck-sub">The deck you show participants during the research session</div>
+      <div class="slide-list">
+        <div class="slide-item">
+          <div class="slide-num">01</div>
+          <div class="slide-info">
+            <h4>Title &amp; Welcome</h4>
+            <p>Project name, session type, your team branding. Sets the tone.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">02</div>
+          <div class="slide-info">
+            <h4>Session Overview &amp; Confidentiality</h4>
+            <p>Explain what you're doing, how long it'll take, and that their feedback is confidential.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">03</div>
+          <div class="slide-info">
+            <h4>Research Context</h4>
+            <p>Briefly explain what you're exploring and why — keep it neutral to avoid anchoring.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">04</div>
+          <div class="slide-info">
+            <h4>What We Want to Learn</h4>
+            <p>2–4 clear questions you're answering. Helps participants understand what's useful to share.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">05</div>
+          <div class="slide-info">
+            <h4>Key Screens / Product Overview</h4>
+            <p>Annotated screenshot showing all features being tested — labels, callouts, and visual hierarchy.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">06</div>
+          <div class="slide-info">
+            <h4>Phase 1: Understanding Your Day-to-Day</h4>
+            <p>Transition slide with an image of their real environment. Sets the discovery tone.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">07–N</div>
+          <div class="slide-info">
+            <h4>Feature Slides (one per feature)</h4>
+            <p>Each slide: feature name, short description, annotated prototype screenshot. Show one at a time.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">N+1</div>
+          <div class="slide-info">
+            <h4>Rank All Features</h4>
+            <p>List all features together. Ask participant to rank from most to least useful.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">Last</div>
+          <div class="slide-info">
+            <h4>Thank You</h4>
+            <p>Express gratitude, explain next steps, and how their feedback will be used.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINDINGS DECK -->
+    <div class="deck-card findings" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <h3>Key Findings Deck</h3>
+      <div class="deck-sub">The deck you present to stakeholders after research is complete</div>
+      <div class="slide-list">
+        <div class="slide-item">
+          <div class="slide-num">01</div>
+          <div class="slide-info">
+            <h4>Title &amp; Subtitle</h4>
+            <p>"Key Findings" + "User Interview Insights". Brand it to your project.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">02</div>
+          <div class="slide-info">
+            <h4>Report Overview</h4>
+            <p>Table of contents: purpose, methodology, participants, problem, evaluation, risks, focus, next steps.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">03</div>
+          <div class="slide-info">
+            <h4>Research Purpose &amp; Discovery Summary</h4>
+            <p>Goals (validate, test, identify friction) + one-sentence discovery headline with conditional caveat.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">04</div>
+          <div class="slide-info">
+            <h4>Methodology &amp; Participant Profiles</h4>
+            <p>Format, session count, participant breakdown by role and organization. Builds credibility.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">05</div>
+          <div class="slide-info">
+            <h4>The Problem (Current Workflow Reality)</h4>
+            <p>Pain points organized into 2–3 categories with participant quotes. This is the emotional anchor of the deck.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">06</div>
+          <div class="slide-info">
+            <h4>Feature Evaluation: Conditional Value</h4>
+            <p>Features were positive, BUT — state the conditions. What must be true for value to materialize.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">07</div>
+          <div class="slide-info">
+            <h4>Features That Emerged Organically</h4>
+            <p>Things participants asked for that weren't in the prototype. Organize by timing (during / after / both).</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">08</div>
+          <div class="slide-info">
+            <h4>Prioritization Matrix</h4>
+            <p>Top 3 priorities based on aggregate ranking. State each with its rationale.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">09</div>
+          <div class="slide-info">
+            <h4>Adoption Risks</h4>
+            <p>4–5 risk cards with severity levels. End with the killer insight that ties them together.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">10</div>
+          <div class="slide-info">
+            <h4>Design Improvements (Act Now)</h4>
+            <p>Things that can move forward without additional decisions. Quick wins that build momentum.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">11</div>
+          <div class="slide-info">
+            <h4>Engineering Considerations</h4>
+            <p>Infrastructure, integration, and technical questions surfaced by research. Hand-off to eng.</p>
+          </div>
+        </div>
+        <div class="slide-item">
+          <div class="slide-num">12</div>
+          <div class="slide-info">
+            <h4>Next Steps</h4>
+            <p>3 concrete actions: scope confirmation, iteration round 2 prototype, and any compliance review needed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ BEST PRACTICES ═══════ -->
+<section id="tips">
+  <div class="section-label">Best Practices</div>
+  <h2>Interview <em>Tips &amp; Techniques</em></h2>
+  <p class="section-desc">Practical guidance for running effective interviews, from moderation to analysis.</p>
+
+  <div class="tips-grid">
+    <div class="tip-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="tip-icon">🎯</div>
+      <h4>Start with Context, Not Features</h4>
+      <p>Spend the first 15–20 minutes understanding their world before showing anything. If you lead with the solution, every answer will be anchored to your framing instead of their reality.</p>
+    </div>
+    <div class="tip-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="tip-icon">🔇</div>
+      <h4>Embrace Silence</h4>
+      <p>After asking a question, wait 5–7 seconds before following up. The best insights often come after the participant has had time to think past their initial reaction.</p>
+    </div>
+    <div class="tip-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="tip-icon">🪞</div>
+      <h4>Mirror, Don't Lead</h4>
+      <p>Repeat back what they said in their own words: "So you're saying…" This validates their input and often prompts them to go deeper without you introducing bias.</p>
+    </div>
+    <div class="tip-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="tip-icon">📸</div>
+      <h4>One Feature at a Time</h4>
+      <p>Show concepts individually, not all at once. Showing everything together creates comparison bias and cognitive overload — exactly what you're trying to avoid in the product itself.</p>
+    </div>
+    <div class="tip-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="tip-icon">📝</div>
+      <h4>Separate Moderator &amp; Notetaker</h4>
+      <p>The moderator should focus entirely on the conversation. A dedicated notetaker captures verbatim quotes, tags themes in real time, and flags follow-up opportunities.</p>
+    </div>
+    <div class="tip-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <div class="tip-icon">⚖️</div>
+      <h4>Mix Qual + Quant in One Session</h4>
+      <p>Use open-ended questions for depth, then end with a feature ranking exercise for lightweight quantitative signal. This mixed approach makes findings immediately actionable.</p>
+    </div>
+  </div>
+
+  <!-- DO / DON'T -->
+  <div class="dodont-grid" style="margin-top: 3rem;">
+    <div class="dodont-card do-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <h3>✓ Do This</h3>
+      <ul class="dodont-list">
+        <li>"Tell me about the last time you dealt with [problem]."</li>
+        <li>"Walk me through how you'd use this during that situation."</li>
+        <li>"What concerns come to mind?"</li>
+        <li>"What's missing that you'd need?"</li>
+        <li>"If this didn't integrate with [system], would you still use it?"</li>
+        <li>Use participant quotes in your findings report</li>
+        <li>Organize findings by theme, not by person</li>
+        <li>Include user quotes alongside every key finding</li>
+      </ul>
+    </div>
+    <div class="dodont-card dont-card" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;">
+      <h3>✗ Don't Do This</h3>
+      <ul class="dodont-list">
+        <li>"Would you use this feature?" (people can't predict future behavior)</li>
+        <li>"Don't you think this would save time?" (leading question)</li>
+        <li>"Rate this from 1–10" without context (meaningless number)</li>
+        <li>Show all features at once on a single screen</li>
+        <li>Start with the prototype before understanding current workflow</li>
+        <li>Present findings organized by participant (hard to act on)</li>
+        <li>Treat all findings as equally urgent</li>
+        <li>Skip the adoption question ("What would need to be true?")</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  UX Research &amp; Interview Playbook — A guide to planning, conducting, and presenting user research.
+</footer>
+
+<script src="script.js"></script>
+
+
+
+</body></html>
